@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+approvals.json
+.env
+data/toolA_coaching/
